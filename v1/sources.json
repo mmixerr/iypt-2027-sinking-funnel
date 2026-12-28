@@ -1,0 +1,376 @@
+[
+  {
+    "id": 1,
+    "author": "IYPT · IOC",
+    "date": "14.07.2026",
+    "title": "Problems for the 40th IYPT 2027 · 7. Sinking funnel",
+    "url": "https://iypt.org/iypt-2027-problems/",
+    "check": "Текст №7. Длинный носик вниз, вертикальное отпускание, устойчивость и опрокидывание. Высота пуска, материал и порог массы не заданы.",
+    "type": "справка"
+  },
+  {
+    "id": 2,
+    "author": "CaYPT · Z. Qin, A. Shen",
+    "date": "28.11.2026",
+    "title": "IYPT 2027 References",
+    "url": "https://caypt.org/student-resources/caypt-2027-references/",
+    "check": "Проверены дата сводки и категории. Для №7 указано 25% наполнения подборки. Это не оценка готовности решения.",
+    "type": "справка"
+  },
+  {
+    "id": 3,
+    "author": "CaYPT",
+    "date": "сезон 2027",
+    "title": "7. Sinking funnel",
+    "url": "https://caypt.org/student-resources/caypt-2027-references/7-sinking-funnel/",
+    "check": "Проверены текст и адреса [09, 18]. Есть темы сопротивления и угла атаки. Раздел научных работ в открытой версии пуст.",
+    "type": "справка"
+  },
+  {
+    "id": 4,
+    "author": "Турнир юных физиков · Россия",
+    "date": "сезон 2027",
+    "title": "7. Тонущая воронка",
+    "url": "https://iypt.ru/%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8/2026/7-%D1%82%D0%BE%D0%BD%D1%83%D1%89%D0%B0%D1%8F-%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%B0/",
+    "check": "Текст, библиография и гипотезы с пометкой ИИ. Есть идеи с двумя камерами и грузами. Встроенное видео совпадает с [10], ссылка USNA ведёт к [24].",
+    "type": "справка"
+  },
+  {
+    "id": 5,
+    "author": "New Zealand Young Physicists’ Trust",
+    "date": "сезон 2027",
+    "title": "Problem 5: Sinking Funnel",
+    "url": "https://iypt.org.nz/?page_id=3211",
+    "check": "Текст. Местный №5 прямо сопоставлен с международным №7. Совет снимать через прозрачную стенку. Данных нет.",
+    "type": "справка"
+  },
+  {
+    "id": 6,
+    "author": "Turniej Młodych Fizyków · Польша",
+    "date": "сезон 2027",
+    "title": "Tegoroczny Turniej · 7. Tonący lejek",
+    "url": "https://tmf.org.pl/tegoroczny-turniej/",
+    "check": "Сверен польский текст о затухании и потере устойчивости. Независимых результатов в формулировке нет. Страница меняется по сезонам.",
+    "type": "справка"
+  },
+  {
+    "id": 7,
+    "author": "I. Martchenko, N. Karpenko-Chernikov, A. Zinkevich, A. Mirkin",
+    "date": "16.07.2026",
+    "title": "Preparation to the Young Physicists’ Tournaments’ 2027",
+    "url": "https://tmfcr.cz/40/pdf/kit.pdf#page=36",
+    "check": "Титул и раздел №7 с листа 36. Черновик Reference Kit. Содержит фото, ссылки на опыты и аналоги. Идентификатор [16] уточнён по YouTube.",
+    "type": "справка"
+  },
+  {
+    "id": 8,
+    "author": "Shanghai Normal University · сайт физлаборатории",
+    "date": "сезон 2027",
+    "title": "2027年第40届IYPT赛题与参考翻译及浅析 · 07 下沉的漏斗",
+    "url": "https://phylab.shnu.edu.cn/_upload/article/files/6e/0e/0ad479ae46c9a9f4a58a4b16c347/ed74bae5-8aa3-44fc-9932-b3a82ba57e55.pdf#page=6",
+    "check": "Текст разбора №7. Предлагает измерять внутренний уровень, крен и осадку вместе. Предупреждает о гипотезе запертого газа. Авторство разбора не установлено.",
+    "type": "справка"
+  },
+  {
+    "id": 9,
+    "author": "CaYPT · автор съёмки не указан",
+    "date": "21.10.2026 UTC",
+    "title": "Sinking Funnel demonstration · Glass_Funnel.mov",
+    "url": "https://drive.google.com/file/d/1MTFhrGi9xPtCO9LPSN3XldZVCcW4bUK0/view?t=2.874",
+    "check": "Файл создан в Drive в указанную дату. Просмотр отдельных кадров в плеере, около 19 с. Видны возвраты и уход под воду. Нет калибровки, см. с. 3.",
+    "type": "видео"
+  },
+  {
+    "id": 10,
+    "author": "Alex Mirkin",
+    "date": "26.06.2026",
+    "title": "Reproduction of Dancing Funnel",
+    "url": "https://youtube.com/shorts/oWBBG1vxZG4",
+    "check": "Метаданные по [07], адрес сверён с [04]. Базовый вариант для сопоставления с [11]. Частота съёмки и размеры не подтверждены.",
+    "type": "видео"
+  },
+  {
+    "id": 11,
+    "author": "Alex Mirkin",
+    "date": "26.06.2026",
+    "title": "Reproduction of Dancing Funnel with additional weight",
+    "url": "https://youtube.com/shorts/b62XwNUpvfg",
+    "check": "Запись в [07]. Добавленный груз заявлен в заголовке. Масса, высота его крепления и изменение амплитуды неизвестны.",
+    "type": "видео"
+  },
+  {
+    "id": 12,
+    "author": "IYPT Sweden",
+    "date": "06.08.2026",
+    "title": "IYPT 2027, Problem 7. Sinking Funnel - Demo",
+    "url": "https://www.youtube.com/watch?v=bxjBcUtKINo",
+    "check": "Карточка и описание. Пластиковая воронка падает с высоты, отмечено несколько фаз. Числа и характер каждой фазы не указаны.",
+    "type": "видео"
+  },
+  {
+    "id": 13,
+    "author": "IYPT Sweden",
+    "date": "11.08.2026",
+    "title": "IYPT 2027 - 7 Sinking Funnel",
+    "url": "https://www.youtube.com/watch?v=pncXD_KF_dI",
+    "check": "Описание на шведском. Авторы сообщают о сравнительно лёгком пластике и кажущемся выпрямлении после крена. Плотность и угол неизвестны.",
+    "type": "видео"
+  },
+  {
+    "id": 14,
+    "author": "Bai’s IYPT Physics Lab",
+    "date": "06.08.2026",
+    "title": "IYPT 2027 7. Sinking funnel (Competition Materials)",
+    "url": "https://www.youtube.com/watch?v=9-DmOOtJaqk",
+    "check": "Только описание коммерческого предложения. Слайды, расчёт и отчёт не проверены. К открытым решениям не отнесено.",
+    "type": "видео"
+  },
+  {
+    "id": 15,
+    "author": "GetAClass · Физика в опытах и экспериментах",
+    "date": "05.03.2020",
+    "title": "Саксонская чаша для измерения времени",
+    "url": "https://youtu.be/eaMWu4OUtMw",
+    "check": "Библиография [07]. Опыт о времени затопления. Отдельных наблюдений за носиком или креном не подтверждает.",
+    "type": "видео"
+  },
+  {
+    "id": 16,
+    "author": "Canadian Young Physicists’ Tournament",
+    "date": "07.09.2019",
+    "title": "IYPT 2020 Problem 6 Saxon Bowl Demonstration",
+    "url": "https://www.youtube.com/watch?v=rr1r9yImb_M",
+    "check": "Карточка YouTube. Контроль с чашей. В тексте [07] дата 08.09 и спорный знак I/l. Взяты дата и адрес из индекса YouTube. Условия съёмки неизвестны.",
+    "type": "видео"
+  },
+  {
+    "id": 17,
+    "author": "WASUTHA Janonsoong",
+    "date": "28.02.2020",
+    "title": "International Young Physicists : saxon bowl",
+    "url": "https://youtu.be/xWTSq1yVf50",
+    "check": "Название, дата и канал только по [07]. Альтернативная демонстрация чаши. Форма отверстия и ход опыта не проверены.",
+    "type": "видео"
+  },
+  {
+    "id": 18,
+    "author": "John Cimbala",
+    "date": "28.07.2022",
+    "title": "Fluid Mechanics Lesson 03D: Buoyancy and Stability",
+    "url": "https://www.youtube.com/watch?v=AG4Au3ldb54",
+    "check": "Описание лекции, около 11 мин по автору. Применение гидростатики при частичном и полном погружении. Нет данных именно для воронки.",
+    "type": "видео"
+  },
+  {
+    "id": 19,
+    "author": "IYPT",
+    "date": "сезон 2020",
+    "title": "Problems for the 33rd IYPT · 6. Saxon Bowl",
+    "url": "https://iypt.org/problems/iypt-2020-problems/",
+    "check": "Текст. Предмет исследования — время ухода чаши под воду. Обязательного длинного носика, колебаний и порога крена нет.",
+    "type": "справка"
+  },
+  {
+    "id": 20,
+    "author": "A. Greer, E. Kincanon",
+    "date": "2000",
+    "title": "An experiment with Saxon bowls",
+    "url": "https://doi.org/10.1119/1.880442",
+    "check": "Аннотация Gonzaga. Варьировали только размер отверстия. Хороший контроль расхода, вывод о качке невозможен.",
+    "type": "статья",
+    "access": "https://pure.gonzaga.edu/p/en/research-outputs/ldabd7jkhpzg-fe036246-f0f9-4182-af53-761189f363c9"
+  },
+  {
+    "id": 21,
+    "author": "D. Norouzi",
+    "date": "2020",
+    "title": "Saxon Bowl · Young Scientist Research 4(1), 4–7",
+    "url": "https://journal.ayimi.org/wp-content/uploads/sites/7/2021/06/saxon-ball-P-4-7.pdf",
+    "check": "Текст и графики. 54 опыта с цилиндром, монетами и отверстиями. Совпадает тенденция, остаются расхождения. Ученическая работа, статус рецензирования не установлен.",
+    "type": "ученическая статья"
+  },
+  {
+    "id": 22,
+    "author": "S.-H.-S. Zhong, R.-B. Yi, J.-W. Li и др.",
+    "date": "2021",
+    "title": "Research on the sinking time of Saxon bowl",
+    "url": "https://wlsy.nenu.edu.cn/2102zshs.pdf",
+    "check": "Английское резюме на с. 42 и выходные данные. Для двух типов чаш время уменьшается с массой и площадью отверстия. Слабый эффект плотности относится к их серии. Часть скана плохо читается.",
+    "type": "статья"
+  },
+  {
+    "id": 23,
+    "author": "S. Jaikumar, L. Yang",
+    "date": "2022",
+    "title": "Theoretical and experimental study of motion and sinking time of Saxon bowls",
+    "url": "https://doi.org/10.1088/1361-6404/ac4b6a",
+    "check": "Аннотация IOP. Печатные полусферы, коэффициент расхода определяли опорожнением. При обратном течении через длинный носик нужна новая проверка.",
+    "type": "статья",
+    "access": "https://iopscience.iop.org/article/10.1088/1361-6404/ac4b6a/pdf"
+  },
+  {
+    "id": 24,
+    "author": "J. Otto, C. E. Mungan",
+    "date": "2024",
+    "title": "Flow of water out of a funnel",
+    "url": "https://doi.org/10.1088/1361-6404/ad7107",
+    "check": "Текст PDF USNA и рис. 2. Нестационарное истечение, сила удержания и импульс струи. Закреплённый конус без длинного прямого участка. Не измерение падающей воронки.",
+    "type": "статья",
+    "access": "https://www.usna.edu/Users/physics/mungan/_files/documents/Publications/EJP37.pdf#page=1"
+  },
+  {
+    "id": 25,
+    "author": "H. E. Schulz, D. Z. Zhu",
+    "date": "2017",
+    "title": "Oscillations of Water Levels in Vertical Semi-Immersed Tubes: Analytical Solutions and Experimental Verification",
+    "url": "https://doi.org/10.29252/jafm.73.245.27652",
+    "check": "Аннотация журнала. Различены подъём и спад, распределённые и местные потери. Сопоставлены первые периоды. Не учитывается свободный крен корпуса.",
+    "type": "статья",
+    "access": "https://www.jafmonline.net/article_539.html"
+  },
+  {
+    "id": 26,
+    "author": "J. Marston, G. Toyofuku, C. Li, T. Truscott, J. Uddin",
+    "date": "2018",
+    "title": "Drainage, rebound and oscillation of a meniscus in a tube",
+    "url": "https://doi.org/10.1063/1.5038662",
+    "check": "Аннотация Birmingham. Радиус и глубина влияют на отскок мениска. Отрыв и струя отнимают энергию. Наличие струи в вашей установке требует съёмки.",
+    "type": "статья",
+    "access": "https://research.birmingham.ac.uk/en/publications/drainage-rebound-and-oscillation-of-a-meniscus-in-a-tube/"
+  },
+  {
+    "id": 27,
+    "author": "R. P. Smith, E. H. Matlis",
+    "date": "2019",
+    "title": "Gravity-driven fluid oscillations in a drinking straw",
+    "url": "https://doi.org/10.1119/1.5095945",
+    "check": "Аннотация в индексе и запись [07]. Масса столба меняется, затухание подбирается. Полезно для отдельной трубки, коэффициент нельзя приписать всей воронке.",
+    "type": "статья",
+    "access": "https://www.researchgate.net/publication/333159601_Gravity-driven_fluid_oscillations_in_a_drinking_straw"
+  },
+  {
+    "id": 28,
+    "author": "E. Lorenceau, D. Quéré, J.-Y. Ollitrault, C. Clanet",
+    "date": "2001",
+    "title": "Gravitational oscillations of a liquid column",
+    "url": "https://arxiv.org/abs/physics/0106096",
+    "check": "Аннотация arXiv. При малой вязкости существенны входные и выходные потери. Разбор начального подъёма при нулевой массе столба. Не учитывает движение оболочки.",
+    "type": "препринт"
+  },
+  {
+    "id": 29,
+    "author": "M. Vantorre",
+    "date": "1990",
+    "title": "Influence of draft variations on heave added-mass and hydrodynamic damping coefficients of floating bodies",
+    "url": "https://marineinfo.org/imis?module=ref&refid=126272",
+    "check": "Аннотация MarineInfo и VLIZ. Расчёт с экспериментальными данными для плавающего конуса. Обосновывает проверку зависимости от осадки. Нет оснований переносить коэффициенты на открытый носик.",
+    "type": "статья"
+  },
+  {
+    "id": 30,
+    "author": "H. Gu, P. Stansby, T. Stallard, E. Carpintero Moreno",
+    "date": "2018",
+    "title": "Drag, added mass and radiation damping of oscillating vertical cylindrical bodies in heave and surge in still water",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2018.06.012",
+    "check": "PDF, §4.1, табл. 1 и рис. 5–6. Разделены инерция и сопротивление по спаду качки. Форма днища и нормировка коэффициентов важны. Поплавок не затапливается.",
+    "type": "статья",
+    "access": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Guetal.pdf#page=5"
+  },
+  {
+    "id": 31,
+    "author": "M. G. Gaeta, G. Segurini, A. M. Moreno, R. Archetti",
+    "date": "2020",
+    "title": "Implementation and Validation of a Potential Model for a Moored Floating Cylinder under Waves",
+    "url": "https://doi.org/10.3390/jmse8020131",
+    "check": "Текст и подписи. Отслеживание маркера, свободный спад, затем волновые испытания. Для воронки пригодна последовательность калибровки. Связи швартовки отличаются.",
+    "type": "статья",
+    "access": "https://www.mdpi.com/2077-1312/8/2/131"
+  },
+  {
+    "id": 32,
+    "author": "J. E. Kerwin · MIT",
+    "date": "1991",
+    "title": "13.00 Lecture Notes — Ocean Engineering Hydrostatics",
+    "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/6d52581f5ae04fc1b0df4910226a742e_hydrostat_reading.pdf#page=46",
+    "check": "Титул и §14.3, с. 44–46. Поправка за свободную поверхность, роль связи отсеков. Основание для малых углов и почти постоянного объёма воды. Нет порога динамического переворота.",
+    "type": "справка"
+  },
+  {
+    "id": 33,
+    "author": "U. Jain, V. Novaković, H. Bogaert, D. van der Meer",
+    "date": "2022",
+    "title": "On wedge-slamming pressures",
+    "url": "https://doi.org/10.1017/jfm.2021.1129",
+    "check": "Статья, описание скоростной съёмки клина и конуса и смачивания. Контролируемая скорость. Начало удара чувствительно к подъёму воды. Открытого канала нет.",
+    "type": "статья",
+    "access": "https://ris.utwente.nl/ws/portalfiles/portal/275731741/on_wedge_slamming_pressures.pdf#page=1"
+  },
+  {
+    "id": 34,
+    "author": "N. B. Speirs, J. Belden, Z. Pan и др.",
+    "date": "2018",
+    "title": "Reducing water entry impact forces",
+    "url": "https://arxiv.org/abs/1806.11453",
+    "check": "Аннотация arXiv. Ранняя сила входа сферы и изменение присоединённой массы. Предварительная струя меняет течение. Другая геометрия, нельзя брать их силу для носика.",
+    "type": "препринт"
+  },
+  {
+    "id": 35,
+    "author": "T. Manderbacka, P. Ruponen, J. Kulovesi, J. Matusiak",
+    "date": "2015",
+    "title": "Model experiments of the transient response to flooding of the box shaped barge",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2015.06.002",
+    "check": "Aalto и аннотация издателя. Сравнение качки частично залитого отсека и резкого затопления. Полезен дизайн серий. Боковое повреждение баржи несимметрично.",
+    "type": "статья",
+    "access": "https://research.aalto.fi/en/publications/model-experiments-of-the-transient-response-to-flooding-of-the-bo/"
+  },
+  {
+    "id": 36,
+    "author": "T. Manderbacka, T. Mikkola, P. Ruponen, J. Matusiak",
+    "date": "2015",
+    "title": "Transient response of a ship to an abrupt flooding accounting for the momentum flux",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2015.06.001",
+    "check": "Aalto и аннотация издателя. Учёт импульса струи позволяет воспроизвести первый крен в противоположную сторону. Знак момента в воронке требует проверки.",
+    "type": "статья",
+    "access": "https://research.aalto.fi/en/publications/transient-response-of-a-ship-to-an-abrupt-flooding-accounting-for/"
+  },
+  {
+    "id": 37,
+    "author": "M. K. Sharma, R. P. Chhabra",
+    "date": "1991",
+    "title": "An experimental study of free fall of cones in Newtonian and Non-Newtonian media: drag coefficient and wall effects",
+    "url": "https://www.sciencedirect.com/science/article/pii/025527019180012E",
+    "check": "Аннотация и список автора IIT Kanpur, №76. Меняли диаметр трубы. Не выявили влияния угла в изученном диапазоне. Открытая полость и носик требуют отдельного теста.",
+    "type": "статья",
+    "access": "https://iitk.ac.in/che/faculty/rpc/rpc-publications.pdf#page=9"
+  },
+  {
+    "id": 38,
+    "author": "S. Field, M. Klaus, M. Moore, F. Nori",
+    "date": "1997",
+    "title": "Chaotic dynamics of falling disks",
+    "url": "https://doi.org/10.1038/40817",
+    "check": "Карточка Nature и текст авторов. Карта режимов по инерции и Re различает ровное падение, колебания и кувыркание. Границы для дисков неприменимы к воронке.",
+    "type": "статья",
+    "access": "https://public.websites.umich.edu/~nori/disks/long.pdf#page=1"
+  },
+  {
+    "id": 39,
+    "author": "J. Hong",
+    "date": "2021",
+    "title": "Research on the Sinking Factor of Saxon Bowl",
+    "url": "https://doi.org/10.6919/ICJE.202107_7(7).0078",
+    "check": "Текст и табличные значения на с. 548. С ростом высоты чаши время растёт, единица времени напечатана как мм. Коэффициенты аппроксимации не использованы.",
+    "type": "статья",
+    "access": "https://www.icj-e.org/download/ICJE-7-7-544-549.pdf#page=1"
+  },
+  {
+    "id": 40,
+    "author": "晏玲",
+    "date": "13.04.2020",
+    "title": "Saxon Bowl 正面下沉",
+    "url": "https://youtube.com/shorts/AqK3Hf5oFT4",
+    "check": "Только запись в [07]. Фронтальный ракурс заявлен в названии. Сравнение чаши с воронкой требует общего масштаба, которого по записи установить нельзя.",
+    "type": "видео"
+  }
+]
